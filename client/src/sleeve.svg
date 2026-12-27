@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 218" fill="none">
+  <defs>
+    <pattern id="lines" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M1 0v12" stroke="#181c1b" stroke-width="3" />
+    </pattern>
+    <clipPath id="square"><rect x="34" y="21" width="176" height="176" rx="3"/></clipPath>
+  </defs>
+  <g transform="rotate(10 239 110)">
+    <circle cx="239" cy="110" r="95" fill="#19201f"/>
+    <g stroke="#4c514d" stroke-width="1">
+      <circle cx="239" cy="110" r="39"/>
+      <circle cx="239" cy="110" r="43"/>
+      <circle cx="239" cy="110" r="47"/>
+      <circle cx="239" cy="110" r="51"/>
+      <circle cx="239" cy="110" r="55"/>
+      <circle cx="239" cy="110" r="59"/>
+      <circle cx="239" cy="110" r="63"/>
+      <circle cx="239" cy="110" r="67"/>
+      <circle cx="239" cy="110" r="71"/>
+      <circle cx="239" cy="110" r="75"/>
+      <circle cx="239" cy="110" r="79"/>
+      <circle cx="239" cy="110" r="83"/>
+      <circle cx="239" cy="110" r="87"/>
+    </g>
+    <path d="M274 92 317 68A88 88 0 0 1 328 118L278 113Z" fill="#fff" opacity=".08"/>
+    <circle cx="239" cy="110" r="32" fill="#f3b644"/>
+    <circle cx="239" cy="110" r="19" stroke="#b26328"/>
+    <circle cx="239" cy="110" r="5" fill="#f8f6ef"/>
+  </g>
+  <g transform="rotate(-9 122 109)">
+    <g clip-path="url(#square)">
+      <rect x="34" y="21" width="176" height="176" fill="#ed542b"/>
+      <circle cx="60" cy="194" r="113" fill="#ffe5aa"/>
+      <path d="M88 197A121 121 0 0 1 210 75v122Z" fill="#1d2521"/>
+      <circle cx="209" cy="194" r="84" fill="#f4b545"/>
+      <circle cx="209" cy="194" r="47" fill="#ed542b"/>
+      <circle cx="117" cy="88" r="36" fill="url(#lines)"/>
+      <path d="M48 35h46m-46 6h25" stroke="#1b211e" stroke-width="3"/>
+      <circle cx="195" cy="36" r="6" stroke="#fcefce" stroke-width="2"/>
+    </g>
+  </g>
+</svg>

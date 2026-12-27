@@ -1,0 +1,17 @@
+{
+  "name": "record-shelf",
+  "private": true,
+  "version": "1.0.0",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "server",
+    "client"
+  ],
+  "scripts": {
+    "build": "npm run build --workspaces",
+    "server": "npm run start --workspace server",
+    "client": "npm run dev --workspace client"
+  }
+}
